@@ -17,7 +17,7 @@ with the following properties:
 
 Note that `ElasticUrl` is the only mandatory configuration to give, except if you need to overwrite the default value of another ones.
 
-### XML file example
+## XML file example
 
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>

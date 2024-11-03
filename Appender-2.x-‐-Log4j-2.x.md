@@ -28,18 +28,18 @@ Note that `ElasticUrl` is the only mandatory configuration to give, except if yo
         </Console>
         <ElasticsearchAppender name="Elasticsearch">
             <PatternLayout pattern="%msg"/>
-            <Application>myApplication</Application>
-            <Environment>local</Environment>
-            <Converter>com.chavaillaz.appender.DefaultEventConvertercom.chavaillaz.appender.DefaultEventConverter
-            </Converter>
-            <Url>http://localhost:9300</Url>
-            <Index>ha</Index>
-            <IndexSuffix>-yyyy.MM.dd</IndexSuffix>
-            <User>elastic</User>
-            <Password>changeme</Password>
-            <Parallel>true</Parallel>
-            <BatchSize>10</BatchSize>
-            <BatchDelay>1000</BatchDelay>
+            <ApplicationName>myApplication</ApplicationName>
+            <EnvironmentName>local</EnvironmentName>
+            <ElasticConverter>com.chavaillaz.appender.log4j.converter.DefaultEventConverter</ElasticConverter>
+            <ElasticUrl>http://localhost:9300</ElasticUrl>
+            <ElasticIndex>ha</ElasticIndex>
+            <ElasticIndexSuffix>-yyyy.MM.dd</ElasticIndexSuffix>
+            <ElasticUser>elastic</ElasticUser>
+            <ElasticPassword>changeme</ElasticPassword>
+            <ElasticParallelExecution>true</ElasticParallelExecution>
+            <ElasticBatchSize>10</ElasticBatchSize>
+            <ElasticBatchInitialDelay>1000</ElasticBatchInitialDelay>
+            <ElasticBatchDelay>1000</ElasticBatchDelay>
         </ElasticsearchAppender>
     </Appenders>
     <Loggers>

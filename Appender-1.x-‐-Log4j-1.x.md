@@ -59,7 +59,7 @@ Note that `elasticUrl` is the only mandatory configuration to give, except if yo
 </log4j:configuration>
 ```
 
-### Property file example
+## Property file example
 
 ```
 log4j.appender.ELASTIC=com.chavaillaz.appender.log4j.elastic.ElasticsearchAppender

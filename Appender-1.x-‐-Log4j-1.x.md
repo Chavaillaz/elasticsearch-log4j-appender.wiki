@@ -1,6 +1,6 @@
 ## Configuration
 
-In the configuration file, add a new appender `ElasticsearchAppender` (from package `com.chavaillaz.appender.log4j`) with the following properties:
+In the configuration file, add a new appender `ElasticsearchAppender` using package `com.chavaillaz.appender.log4j` with the following properties:
 
 - `applicationName` (default `unknown`). It can also be specified as environment variable or system property `APPLICATION`.
 - `hostName` (default is the machine host name). It can also be specified as environment variable or system property `HOST`.
